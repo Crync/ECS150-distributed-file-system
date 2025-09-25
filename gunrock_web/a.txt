@@ -1,0 +1,23 @@
+tests/disk_images/a.img LocalFileSystem.cpp 3
+./ds3ls tests/disk_images/a.img /a/b
+
+./ds3bits tests/disk_images/a.img
+// ./ds3mkdir tests/disk_images/a.img 2 c.txt
+./ds3touch tests/disk_images/a.img 2 c.txt
+./ds3rm tests/disk_images/d.img 2 c.txt
+
+./ds3bits test.img
+zip submitted.zip LocalFileSystem.cpp DistributedFileSystemService.cpp ds3bits.cpp ds3cat.cpp ds3cp.cpp ds3ls.cpp ds3mkdir.cpp ds3rm.cpp ds3touch.cpp
+
+./ds3cp tests/disk_images/d.img tests/6kwords.txt 51
+
+
+./ds3ls z.img /
+./ds3bits a.img 
+./ds3ls tests/disk_images/d.img /a/b
+./ds3cp tests/disk_images/d.img a.txt 51
+./ds3cat tests/disk_images/a.img 3
+./ds3ls tests/disk_images/c.img /
+tests/disk_images/d.img 0 49
+
+./ds3cp a.img tests/6kwords.txt 3
